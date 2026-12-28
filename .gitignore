@@ -1,0 +1,10 @@
+# 忽略临时/运行时产物
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+check.py
+
+# 打包产物不入库
+QX_EHM_DataVis_repo.zip
+*.zip
